@@ -1,15 +1,19 @@
+# Update (May 2026)
+
+The full anonymized dataset is now publicly available on Hugging Face (https://huggingface.co/datasets/pencil-code/anonymized_data)! Due to the sensitive nature of student data, the Pencil Code dataset is under a gated release, and all access requests must be submitted via Hugging Face. Requests willl then be reviewed by the Pencil Code team.  
+
 # Overview
-This is the public release for the paper *"Learning to Model Student Learning with 3.5 Million Program Traces"*.
+This is the public release for the paper *"Learning to Model Student Learning with 3.5 Million Program Traces"*, published in the proceedings of the 27th International Conference on AI in Education. 
+
+
 
 **Paper Link**:  https://arxiv.org/pdf/2510.05056
 
 For any questions, please contact megha@cs.stanford.edu and alexisro@mit.edu !
 
-We currently release a subset of our dataset and code that evaluates different metrics of program traces. 
+In this repo, we  release a subset of our dataset and code that evaluates different metrics of program traces. 
 Concretely, we release traces for 50 users per each of 200 assignments. We incclude generated from the trace model, synthetic model, and last state model.
-
-We are unable to provide ground truth user data in this repository in order to protect the privacy of Pencil Code users (many are K-12 students). However, in coordination with Pencil Code, we will release a synthetic dataset generated from this model for every (username, program title) trace in the entire dataset, along with our models trained on anonymized data. We will also share the full data on Hugging Face with gated permisions (https://huggingface.co/docs/hub/en/models-gated), with access pending approval from the Pencil Code team.  **We will provide updates about the release here.**
-
+The full anonymized dataset is now publicly available on Hugging Face (https://huggingface.co/datasets/pencil-code/anonymized_data). 
 
 Example Usage:
 
@@ -52,3 +56,20 @@ for [1..300]
   speed 1000
   dot random color
 ```
+
+
+### Citation
+
+If you use our work, please cite us! 
+
+```
+@inproceedings{ross2026pencilcode,
+  title     = {Modeling Student Learning with 3.8 Million Program Traces},
+  author    = {Ross, Alexis and Srivastava, Megha and Blanchard, Jeremiah and Andreas, Jacob},
+  booktitle = {Artificial Intelligence in Education (AIED 2026)},
+  address   = {Seoul, South Korea},
+  year      = {2026}
+}
+```
+
+
