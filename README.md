@@ -1,5 +1,4 @@
-# Update (May 2026)
-
+# Update
 The full anonymized dataset is now publicly available on Hugging Face (https://huggingface.co/datasets/pencil-code/anonymized_data)! Due to the sensitive nature of student data, the Pencil Code dataset is under a gated release, and all access requests must be submitted via Hugging Face. Requests willl then be reviewed by the Pencil Code team.  
 
 # Overview
@@ -65,7 +64,7 @@ If you use our work, please cite us!
 ```
 @inproceedings{ross2026pencilcode,
   title     = {Modeling Student Learning with 3.8 Million Program Traces},
-  author    = {Ross, Alexis and Srivastava, Megha and Blanchard, Jeremiah and Andreas, Jacob},
+  author    = {Ross*, Alexis and Srivastava*, Megha and Blanchard, Jeremiah and Andreas, Jacob},
   booktitle = {Artificial Intelligence in Education (AIED 2026)},
   address   = {Seoul, South Korea},
   year      = {2026}
